@@ -2,6 +2,7 @@
 .gitignore
 .github
 .vscode
+AGENTS.md
 node_modules
 dist
 dist-ssr
