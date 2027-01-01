@@ -1,0 +1,12 @@
+.git
+.gitignore
+.github
+.vscode
+node_modules
+dist
+dist-ssr
+coverage
+logo
+references
+*.log
+.DS_Store
